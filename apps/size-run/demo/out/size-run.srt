@@ -1,0 +1,83 @@
+1
+00:00:03,200 --> 00:00:08,353
+Forty-three people in a chat thread asking for winter sweaters always
+
+2
+00:00:08,353 --> 00:00:12,460
+ends with six extra XLs and a missed supplier deadline.
+
+3
+00:00:12,910 --> 00:00:17,512
+Size Run replaces the spreadsheet with a tailor’s grading nest:
+
+4
+00:00:17,512 --> 00:00:22,040
+seven concentric sweater outlines scaled to real chest widths.
+
+5
+00:00:22,490 --> 00:00:25,780
+Each outline fills from the hem with one stitch
+
+6
+00:00:25,780 --> 00:00:29,350
+mark per sign-up, next to a dashed reference curve.
+
+7
+00:00:29,800 --> 00:00:34,361
+On the right, the price ladder shows thirty sign-ups at thirty-four dollars
+
+8
+00:00:34,361 --> 00:00:38,740
+per head, and eighteen more units drops it to twenty-seven eighty-eight.
+
+9
+00:00:39,754 --> 00:00:43,144
+Switch to the reference-curve lens and click the Today alert.
+
+10
+00:00:43,594 --> 00:00:50,184
+Pearson’s chi-square test flags XL immediately: thirteen requested where five were expected.
+
+11
+00:00:50,986 --> 00:00:53,888
+Flip View As to Participant and your own
+
+12
+00:00:53,888 --> 00:00:57,516
+size outline highlights right on the drafting mat.
+
+13
+00:00:58,319 --> 00:01:02,788
+On the Cutting table, a five-percent buffer adds two spare
+
+14
+00:01:02,788 --> 00:01:06,949
+sweaters, apportioned to L and M by largest remainder.
+
+15
+00:01:07,399 --> 00:01:11,320
+If the run is still below the supplier’s minimum order
+
+16
+00:01:11,320 --> 00:01:16,039
+quantity, Place order stays locked until the shortfall is closed.
+
+17
+00:01:16,489 --> 00:01:19,449
+One click exports the exact supplier CSV.
+
+18
+00:01:20,251 --> 00:01:24,252
+Finally, the Calendar counts backwards from your event date
+
+19
+00:01:24,252 --> 00:01:28,321
+across shipping, production, and two business days of slack.
+
+20
+00:01:28,771 --> 00:01:32,610
+Set a close date after that last-order cut-off and Size
+
+21
+00:01:32,610 --> 00:01:36,031
+Run warns you in red before anyone gets left out.
